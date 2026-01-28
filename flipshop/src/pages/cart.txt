@@ -1,0 +1,7 @@
+ category
+      ? `http://localhost:5000/api/products?category=${category}`
+      :
+
+const [searchParams] = useSearchParams();
+
+  const category = searchParams.get('category');
